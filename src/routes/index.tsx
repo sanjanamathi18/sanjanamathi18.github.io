@@ -142,7 +142,7 @@ function Index() {
         <div className="tech-ribbon">
           <div className="section-shell ribbon-inner">
             <span>MY EVERYDAY TOOLKIT</span>
-            {["React", "JavaScript", "Python", "Node.js", "MySQL"].map((item) => (
+            {["JavaScript", "Python", "React", "Node.js", "MySQL"].map((item) => (
               <span className="ribbon-tech" key={item}>
                 <span aria-hidden="true">✳</span>
                 {item}
@@ -268,9 +268,10 @@ function Index() {
                 <div className="tags">
                   <span>Test automation</span>
                   <span>API testing</span>
-                  <span>CI/CD</span>
-                  <span>Jenkins</span>
+                  <span>Pytest</span>
                   <span>Docker</span>
+                  <span>Jenkins</span>
+                  <span>CI/CD</span>
                 </div>
               </article>
             </div>

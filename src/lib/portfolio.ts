@@ -5,7 +5,18 @@ export const projects = [
     year: "",
     kind: "organisation-app",
     sourceUrl: "",
-    tags: ["JavaScript", "HTML", "CSS", "Node.js", "Express", "MySQL", "Postman", "Git", "Docker"],
+    tags: [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Node.js",
+      "Express",
+      "MySQL",
+      "Postman",
+      "Git",
+      "Docker",
+      "DataGrip",
+    ],
     description:
       "A fullstack organisation database application connecting a JavaScript, HTML, and CSS interface with Node.js, Express, and MySQL.",
     objective:
@@ -34,9 +45,9 @@ export const projects = [
       "Jest",
       "Playwright",
       "Postman",
+      "GitHub Actions",
       "Docker",
       "Jenkins",
-      "GitHub Actions",
     ],
     description:
       "A fullstack application for managing user data, with unit, route, and end-to-end tests and a CI pipeline.",
@@ -60,7 +71,16 @@ export const projects = [
     year: "2025",
     kind: "products",
     sourceUrl: "https://github.com/sanjanamathi18/product_management",
-    tags: ["JavaScript", "Node.js", "Express", "MySQL", "REST API", "Jest", "Supertest", "Postman"],
+    tags: [
+      "JavaScript",
+      "REST APIs",
+      "Node.js",
+      "Express",
+      "MySQL",
+      "Jest",
+      "Supertest",
+      "Postman",
+    ],
     description:
       "A REST API for managing products, built with Node.js, Express, and MySQL, with automated API tests.",
     objective:
@@ -83,7 +103,7 @@ export const projects = [
     year: "2026",
     kind: "database",
     sourceUrl: "",
-    tags: ["MySQL", "SQL", "DataGrip"],
+    tags: ["SQL", "MySQL", "DataGrip"],
     description:
       "Relational data modelling with a focus on integrity, clear relationships, and efficient queries.",
     objective:
@@ -104,7 +124,7 @@ export const projects = [
     year: "2026",
     kind: "weather",
     sourceUrl: "https://github.com/sanjanamathi18/weather-now",
-    tags: ["JavaScript", "HTML & CSS", "REST APIs", "Chart.js", "Web Storage", "Insomnia"],
+    tags: ["JavaScript", "HTML", "CSS", "Chart.js", "Web Storage", "REST APIs", "Insomnia"],
     description:
       "A dynamic weather application with current conditions, 7-day forecasts, city management, and interactive charts.",
     objective:
@@ -127,7 +147,7 @@ export const projects = [
     year: "2026",
     kind: "games",
     sourceUrl: "https://github.com/sanjanamathi18/browser-games",
-    tags: ["JavaScript", "HTML", "CSS & SCSS", "DOM", "Canvas"],
+    tags: ["JavaScript", "HTML", "CSS", "SCSS", "DOM", "Canvas"],
     description:
       "Tic-tac-toe and rock-paper-scissors against the computer, with a simple interface and light and dark themes.",
     objective:
@@ -171,7 +191,7 @@ export const projects = [
     year: "2024–25 · 3 months",
     kind: "students",
     sourceUrl: "https://github.com/sanjanamathi18/student_management_web",
-    tags: ["Python", "Flask", "SQLite", "HTML", "unittest", "GitHub Actions"],
+    tags: ["Python", "HTML", "Flask", "SQLite", "unittest", "GitHub Actions"],
     description:
       "A fullstack web application for managing student data, built with Flask and SQLite, with automated tests.",
     objective:
@@ -226,13 +246,7 @@ export const projects = [
     year: "2024 · 3 months",
     kind: "testing",
     sourceUrl: "",
-    tags: [
-      "Functional testing",
-      "Exploratory testing",
-      "Test plan",
-      "Test report",
-      "Bug reporting",
-    ],
+    tags: ["Functional testing", "Exploratory testing", "Test plan", "Test report", "Bug report"],
     description:
       "Testing core e-commerce journeys, with clear bug reports and prioritised user-experience improvements.",
     objective:
@@ -274,11 +288,11 @@ export const projects = [
 export const skillGroups = [
   {
     title: "Frontend",
-    skills: ["JavaScript", "React", "HTML5", "CSS3", "Responsive UI", "REST APIs"],
+    skills: ["JavaScript", "HTML", "CSS", "React", "Responsive UI", "REST APIs"],
   },
   {
     title: "Backend & data",
-    skills: ["Python", "FastAPI", "Flask", "Node.js", "Express", "MySQL", "SQLite"],
+    skills: ["Python", "Node.js", "Express", "FastAPI", "Flask", "MySQL", "SQLite"],
   },
   {
     title: "Quality & testing",
@@ -286,15 +300,6 @@ export const skillGroups = [
   },
   {
     title: "Tools & workflow",
-    skills: [
-      "Git",
-      "GitHub Actions",
-      "CI/CD",
-      "Docker",
-      "Jenkins",
-      "Postman",
-      "DataGrip",
-      "AI coding tools",
-    ],
+    skills: ["Git", "GitHub Actions", "Docker", "Jenkins", "CI/CD", "DataGrip", "AI coding tools"],
   },
 ] as const;
