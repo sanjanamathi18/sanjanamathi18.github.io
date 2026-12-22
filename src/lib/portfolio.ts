@@ -39,7 +39,7 @@ export const projects = [
       "GitHub Actions",
     ],
     description:
-      "A fullstack application for secure, efficient user data management, with UI and API testing and automated delivery.",
+      "A fullstack application for managing user data, with unit, route, and end-to-end tests and a CI pipeline.",
     objective:
       "Create a web application for adding, viewing, editing, and deleting users, designed from the start to be easy to test.",
     solution: [
@@ -59,7 +59,7 @@ export const projects = [
     category: "Backend development & API testing",
     year: "2025",
     kind: "products",
-    sourceUrl: "https://github.com/sanjanamathi18/product_managemnet",
+    sourceUrl: "https://github.com/sanjanamathi18/product_management",
     tags: ["JavaScript", "Node.js", "Express", "MySQL", "REST API", "Jest", "Supertest", "Postman"],
     description:
       "A REST API for managing products, built with Node.js, Express, and MySQL, with automated API tests.",
@@ -103,20 +103,21 @@ export const projects = [
     category: "Frontend development",
     year: "2026",
     kind: "weather",
-    sourceUrl: "",
-    tags: ["JavaScript", "HTML & CSS", "REST APIs", "Insomnia"],
+    sourceUrl: "https://github.com/sanjanamathi18/weather-now",
+    tags: ["JavaScript", "HTML & CSS", "REST APIs", "Chart.js", "Web Storage", "Insomnia"],
     description:
       "A dynamic weather application with current conditions, 7-day forecasts, city management, and interactive charts.",
     objective:
       "Turn live weather data into a clear interface where users can check current conditions and plan the week ahead.",
     solution: [
-      "Fetched real-time data from external REST APIs and processed the JSON responses.",
-      "Displayed current conditions, a 7-day forecast, and interactive charts.",
-      "Added city management, with the page updating dynamically in vanilla JavaScript.",
+      "Combined two Open-Meteo APIs: one turns a city name into coordinates, the other returns its weather.",
+      "Displayed current conditions, a 7-day forecast, and interactive hourly charts with Chart.js.",
+      "Built a page to view, search, add, edit, and delete cities through a REST API.",
+      "Handled failed requests and unknown cities with clear messages, and used Web Storage to remember the last city and the light or dark theme.",
       "Explored and tested API requests with Insomnia.",
     ],
     learnings: [
-      "How to work with asynchronous data from an external API.",
+      "How to chain asynchronous API requests and handle errors.",
       "How to present a lot of data without overwhelming the user.",
     ],
   },
@@ -125,16 +126,17 @@ export const projects = [
     category: "Interactive development",
     year: "2026",
     kind: "games",
-    sourceUrl: "",
-    tags: ["JavaScript", "HTML & CSS", "DOM"],
+    sourceUrl: "https://github.com/sanjanamathi18/browser-games",
+    tags: ["JavaScript", "HTML", "CSS & SCSS", "DOM", "Canvas"],
     description:
-      "Tic-tac-toe and rock-paper-scissors, with intuitive interfaces and dynamic score tracking.",
+      "Tic-tac-toe and rock-paper-scissors against the computer, with a simple interface and light and dark themes.",
     objective:
-      "Build two classic games, tic-tac-toe and rock-paper-scissors, that are intuitive to play and run entirely in the browser.",
+      "Build two classic games to play against the computer, running entirely in the browser.",
     solution: [
-      "Implemented the game state and rules in vanilla JavaScript.",
-      "Added win and draw detection with score tracking.",
-      "Updated the interface dynamically through the DOM after every move.",
+      "Implemented the rules of both games and random computer moves in vanilla JavaScript.",
+      "Added win and draw detection to tic-tac-toe, and a final scoreboard to rock-paper-scissors.",
+      "Updated the page through the DOM after every move, with a Canvas animation when the player wins.",
+      "Saved the player’s name and light or dark theme in the browser.",
     ],
     learnings: [
       "How to keep game logic and the interface in sync.",
@@ -168,21 +170,21 @@ export const projects = [
     category: "Fullstack & unit testing",
     year: "2024–25 · 3 months",
     kind: "students",
-    sourceUrl: "",
-    tags: ["Python", "unittest", "Pytest"],
+    sourceUrl: "https://github.com/sanjanamathi18/student_management_web",
+    tags: ["Python", "Flask", "SQLite", "HTML", "unittest", "GitHub Actions"],
     description:
-      "A fullstack application for managing student data, with a strong focus on usability and tested business logic.",
+      "A fullstack web application for managing student data, built with Flask and SQLite, with automated tests.",
     objective:
-      "Make student data simple to manage in an application that is easy to use and validates what is entered.",
+      "Make it simple to add, view, update, and delete student records through a web interface.",
     solution: [
-      "Built a fullstack application in Python for managing student data.",
-      "Kept usability as a priority throughout the design.",
-      "Unit-tested the business logic and validations with unittest and Pytest.",
-      "Made automated tests part of the development workflow.",
+      "Started with a Python console version, then built a web version with Flask and HTML templates.",
+      "Stored the student records in an SQLite database.",
+      "Tested the database operations, web pages, and forms with unittest.",
+      "Set up GitHub Actions to run the tests on every push and pull request to the main branch.",
     ],
     learnings: [
+      "How to turn a console program into a web application.",
       "How unit tests make it safer to change existing code.",
-      "How to test validation rules with both valid and invalid data.",
     ],
   },
   {

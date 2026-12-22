@@ -110,7 +110,7 @@ function Index() {
                 download="Sanjana_M_Fullstack_Developer.docx"
                 className="resume-link"
               >
-                Download résumé <Download size={16} />
+                Download resume <Download size={16} />
               </a>
             </div>
             <div className="hero-location">
@@ -346,7 +346,7 @@ function Index() {
               <Linkedin size={16} /> LinkedIn <ArrowUpRight size={14} />
             </a>
             <a href={resume.url} download="Sanjana_M_Fullstack_Developer.docx">
-              <Download size={16} /> Résumé
+              <Download size={16} /> Resume
             </a>
             <span>
               <MapPin size={16} /> Gothenburg, Sweden
@@ -541,31 +541,31 @@ function ProjectArtwork({ kind }: { kind: string }) {
     const content =
       kind === "students"
         ? {
-            Icon: GraduationCap,
-            title: "Student management",
-            subtitle: "Python · Fullstack development",
-            points: ["Student data", "Business logic", "Unit testing"],
-          }
+          Icon: GraduationCap,
+          title: "Student management",
+          subtitle: "Python · Fullstack development",
+          points: ["Student data", "Business logic", "Unit testing"],
+        }
         : kind === "bakery"
           ? {
-              Icon: Croissant,
-              title: "Bakery digitalisation",
-              subtitle: "From business needs to a prototype",
-              points: ["Requirements", "Acceptance criteria", "Usability"],
-            }
+            Icon: Croissant,
+            title: "Bakery digitalisation",
+            subtitle: "From business needs to a prototype",
+            points: ["Requirements", "Acceptance criteria", "Usability"],
+          }
           : kind === "testing"
             ? {
-                Icon: ShieldCheck,
-                title: "E-commerce quality",
-                subtitle: "Functional & exploratory testing",
-                points: ["User journeys", "Bug reports", "UX improvements"],
-              }
+              Icon: ShieldCheck,
+              title: "E-commerce quality",
+              subtitle: "Functional & exploratory testing",
+              points: ["User journeys", "Bug reports", "UX improvements"],
+            }
             : {
-                Icon: ScanLine,
-                title: "Robust dynamic imaging",
-                subtitle: "HDR image enhancement",
-                points: ["Merge exposures", "SLIC segmentation", "Remove motion"],
-              };
+              Icon: ScanLine,
+              title: "Robust dynamic imaging",
+              subtitle: "HDR image enhancement",
+              points: ["Merge exposures", "SLIC segmentation", "Remove motion"],
+            };
     return (
       <div className="concept-preview" aria-hidden="true">
         <content.Icon size={38} strokeWidth={1.3} />
@@ -661,13 +661,13 @@ function ProjectArtwork({ kind }: { kind: string }) {
         <div>
           <span className="game-kicker">A LITTLE FRIENDLY COMPETITION</span>
           <h4>Your next move.</h4>
-          <p>Two players. Endless possibilities.</p>
+          <p>You against the computer.</p>
           <span className="game-pill">
-            Player X’s turn <span>↗</span>
+            Your turn <span>↗</span>
           </span>
         </div>
         <div className="tic-board">
-          {["X", "O", "", "", "X", "", "O", "", "X"].map((cell, i) => (
+          {["X", "O", "", "", "X", "", "", "", "O"].map((cell, i) => (
             <span key={i} className={cell === "O" ? "tic-o" : ""}>
               {cell}
             </span>
