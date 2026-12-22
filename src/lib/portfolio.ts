@@ -103,7 +103,7 @@ export const projects = [
     year: "2026",
     kind: "database",
     sourceUrl: "",
-    tags: ["SQL", "MySQL", "DataGrip"],
+    tags: ["MySQL", "DataGrip"],
     description:
       "Relational data modelling with a focus on integrity, clear relationships, and efficient queries.",
     objective:
