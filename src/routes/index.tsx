@@ -268,7 +268,7 @@ function Index() {
                 <div className="tags">
                   <span>Test automation</span>
                   <span>API testing</span>
-                  <span>Playwright</span>
+                  <span>Playwright (TS)</span>
                   <span>Pytest</span>
                   <span>Docker</span>
                   <span>Jenkins</span>

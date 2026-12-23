@@ -43,7 +43,7 @@ export const projects = [
       "Express",
       "MySQL",
       "Jest",
-      "Playwright",
+      "Playwright (JS)",
       "Postman",
       "GitHub Actions",
       "Docker",
@@ -296,7 +296,7 @@ export const skillGroups = [
   },
   {
     title: "Quality & testing",
-    skills: ["Playwright", "Pytest", "unittest", "Postman", "API testing", "UI testing"],
+    skills: ["Playwright (JS & TS)", "Pytest", "unittest", "Postman", "API testing", "UI testing"],
   },
   {
     title: "Tools & workflow",
